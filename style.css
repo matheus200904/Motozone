@@ -1,0 +1,224 @@
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #967979;
+    color: #fff5f5;
+    background-image: url('https://img.goodfon.com/original/5120x2880/7/94/peyzazh-motocikl-moto-bike.jpg');
+    background-size: cover; 
+    background-position: center;
+    min-height: 100vh;
+     display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+h3 {
+    color: #b50808;
+    font-size: larger;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000000;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: #dc4d10;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.titulomoto{
+    color: #000000;
+}
+.acessoriosmoto{
+    color: #000;
+}
+.sobre-section {
+    padding: 60px 20px;
+    text-align: center;
+    color: #fff;
+    flex: 1;
+    font-size: 30px;
+}
+.sobre{
+    color: #b50808;
+    font-size: 60px;
+}
+.texto-sobre{
+    color:white;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #aeb4c2;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #b50808;
+}
+.hero p{
+    color: #000;
+}
+
+.hero button {
+    background-color: #e83040;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 10px;
+}
+
+.hero button:hover {
+    background-color: #fffafa;
+    color: #e63946;
+}
+
+.motos, .acessorios {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.moto-lista, .acessorios-lista {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.moto-card, .acessorios-card {
+    background: #000000;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(236, 236, 236, 0.1);
+    transition: transform 0.3s;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.moto-card img, .acessorios-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.moto-card h3, .acessorios-card h3 {
+    color: #ff6200;
+    margin: 10px 0;
+}
+
+.moto-card p, .acessorios-card p {
+    text-align: center;
+    padding: 0 15px;
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.moto-card h4, .acessorios-card h4 {
+    text-align: center;
+    font-weight: bold;
+    color: #2c74d8;
+    margin-bottom: 10px;
+}
+
+.moto-card:hover, .acessorios-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.info-btn {
+    background-color: #4e4242;
+    color: #b50808;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.info-btn:hover {
+    background-color: #e63946;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+
+#contato {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+form input, form textarea {
+    width: 80%;
+    max-width: 400px;
+    margin: 10px auto;
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+form button {
+    background-color: #e63946;
+    color: #000;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); 
+    background: linear-gradient(45deg, #f77f00, #e63946); 
+}
+
+footer {
+    background: #373737;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .redes a {
+    color: #fffafa;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+footer .redes a:hover {
+    color: red;
+}
